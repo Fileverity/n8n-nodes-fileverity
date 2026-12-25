@@ -1,0 +1,62 @@
+{
+	"name": "n8n-nodes-fileverity",
+	"version": "0.1.0",
+	"description": "n8n node for Fileverity: detect AI-generated text, images and voice, and check documents and photos for tampering.",
+	"license": "MIT",
+	"homepage": "https://fileverity.com/en/docs/n8n",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"fileverity",
+		"ai-detection",
+		"ai-text-detection",
+		"ai-image-detection",
+		"deepfake-detection",
+		"ai-voice-detection",
+		"document-verification",
+		"document-fraud",
+		"plagiarism"
+	],
+	"author": {
+		"name": "Entogo Inc.",
+		"email": "hello@fileverity.com",
+		"url": "https://fileverity.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Fileverity/n8n-nodes-fileverity.git"
+	},
+	"bugs": "https://github.com/Fileverity/n8n-nodes-fileverity/issues",
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/FileverityApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Fileverity/Fileverity.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.7.4",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

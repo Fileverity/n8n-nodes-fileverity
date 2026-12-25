@@ -1,0 +1,19 @@
+{
+	"node": "n8n-nodes-fileverity.fileverity",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility"],
+	"alias": ["AI detector", "AI image detection", "deepfake", "voice clone", "document fraud", "plagiarism", "grammar"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://fileverity.com/en/docs/n8n#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://fileverity.com/en/docs/n8n"
+			}
+		]
+	}
+}
