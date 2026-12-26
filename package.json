@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-fileverity",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for Fileverity: detect AI-generated text, images and voice, and check documents and photos for tampering.",
 	"license": "MIT",
 	"homepage": "https://fileverity.com/en/docs/n8n",
